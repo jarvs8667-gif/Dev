@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0a192f"/>
+      <stop offset="55%" stop-color="#113255"/>
+      <stop offset="100%" stop-color="#1b4d7a"/>
+    </linearGradient>
+    <linearGradient id="ice" x1="120" y1="100" x2="400" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#67e8f9"/>
+      <stop offset="50%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="160" y1="140" x2="360" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <!-- Alpine Mountain Silhouette -->
+  <path d="M56 364L168 188L244 294L324 160L456 364H56Z" fill="#0f2942" stroke="#38bdf8" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M168 188L198 232L172 246L146 226L168 188Z" fill="#e0f2fe"/>
+  <path d="M324 160L364 226L334 242L312 216L290 232L324 160Z" fill="#e0f2fe"/>
+  <!-- Stylized Speed Board / Snowboard Curve -->
+  <path d="M108 352C184 392 332 392 408 326" stroke="url(#ice)" stroke-width="26" stroke-linecap="round"/>
+  <path d="M124 348C194 382 326 382 396 322" stroke="#ffffff" stroke-width="8" stroke-linecap="round" opacity="0.85"/>
+  <!-- Surfer Emblem / Snowflake Star -->
+  <circle cx="256" cy="240" r="34" fill="url(#gold)"/>
+  <path d="M256 184V296M200 240H312M216 200L296 280M296 200L216 280" stroke="#ffffff" stroke-width="10" stroke-linecap="round"/>
+</svg>

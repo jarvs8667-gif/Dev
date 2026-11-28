@@ -1,0 +1,6 @@
+{
+  "name": "Slid Surfers: Snow City",
+  "description": "An offline-ready 3D endless surfer through a snowy open-world metropolis with shortcut sky-routes, unlockable skateboards, snowmobiles, and intuitive touch gestures.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
